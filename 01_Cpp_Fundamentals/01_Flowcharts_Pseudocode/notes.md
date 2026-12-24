@@ -41,6 +41,7 @@ Formula:
 ### Flowchart
 
 Start
+
 ↓
 Input side
 ↓
